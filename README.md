@@ -69,3 +69,25 @@ Please see [CONTRIBUTING.md](CONTRIBUTING.md) for the current contribution appro
 ## License
 
 This project is intended to be released under the MIT License. See [LICENSE](LICENSE).
+
+
+## Try the browser prototype
+
+The first interactive prototype is available in `index.html`. It runs entirely in your browser and does not need an API key or send data to a server.
+
+To try it locally, download or clone the repository and open `index.html` in a modern browser.
+
+### What the prototype currently does
+
+- Shows sample checkout, login and onboarding journeys.
+- Runs a small set of transparent, rule-based review prompts.
+- Displays findings with priority, rule ID, explanation and a suggested next step.
+- Keeps all sample data in the browser.
+
+### Current limitations
+
+This is an early demonstration, not a Figma integration or an AI-powered analyser. The sample journeys and checks are intentionally limited. Findings are prompts for human review, not proof of a UX defect.
+
+### Publish a live demo with GitHub Pages
+
+In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and `/(root)`, then save. GitHub Pages will publish the root `index.html` as the site entry point. See the [GitHub Pages setup guide](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
